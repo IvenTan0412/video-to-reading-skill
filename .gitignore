@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Packaged skill artifacts (build outputs; not committed to main)
+*.skill
+dist/
+build/
+
+# User runtime / cache (should never be in this repo)
+.cache/
+video-to-reading-output/
+
+# Local environment overrides
+.env
+.env.local
+
+# Logs
+*.log
