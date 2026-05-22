@@ -35,13 +35,13 @@
 ### 2. 安装 skill
 
 ```bash
-git clone https://github.com/<your-username>/video-to-reading-skill.git ~/.claude/skills/video-to-reading
+git clone https://github.com/IvenTan0412/video-to-reading-skill.git ~/.claude/skills/video-to-reading
 ```
 
 或者：
 
 ```bash
-git clone https://github.com/<your-username>/video-to-reading-skill.git
+git clone https://github.com/IvenTan0412/video-to-reading-skill.git
 ln -s "$PWD/video-to-reading-skill" ~/.claude/skills/video-to-reading
 ```
 
